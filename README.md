@@ -1,5 +1,9 @@
 Buy-In Component
 
+## Screenshot
+
+![Buy-In Popup](./screenshots/preview.png)
+
 Запуск проекта
 
 npm install
